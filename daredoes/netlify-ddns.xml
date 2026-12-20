@@ -13,7 +13,7 @@
   <Category>Network:DNS</Category>
   <WebUI/>
   <TemplateURL>https://raw.githubusercontent.com/maschhoff/docker/master/unraid%20xml/my-Snapcast.xml</TemplateURL>
-  <Icon>https://api.iconify.design/logos/netlify.svg</Icon>
+  <Icon>https://raw.githubusercontent.com/daredoes/unraid-templates/main/images/netlify-ddns-icon.svg</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
